@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nome": "João Silva",
+      "email": "joao@gmail.com",
+      "senha": "123456",
+      "cidade": "Maceió"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Santos",
+      "email": "maria@gmail.com",
+      "senha": "123456",
+      "cidade": "Maceió"
+    },
+    {
+      "id": 3,
+      "nome": "Pedro Oliveira",
+      "email": "pedro@gmail.com",
+      "senha": "123456",
+      "cidade": "Recife"
+    },
+    {
+      "id": 4,
+      "nome": "Ana Costa",
+      "email": "ana@gmail.com",
+      "senha": "123456",
+      "cidade": "Salvador"
+    },
+    {
+      "id": 5,
+      "nome": "Carlos Ferreira",
+      "email": "carlos@gmail.com",
+      "senha": "123456",
+      "cidade": "Maceió"
+    }
+  ],
+  "medicamentos": [
+    {
+      "id": 1,
+      "nome": "Dipirona",
+      "dosagem": "500mg",
+      "frequencia": "8/8h"
+    },
+    {
+      "id": 2,
+      "nome": "Paracetamol",
+      "dosagem": "750mg",
+      "frequencia": "6/6h"
+    },
+    {
+      "id": 3,
+      "nome": "Omeprazol",
+      "dosagem": "20mg",
+      "frequencia": "1x ao dia"
+    }
+  ],
+  "sintomas": [
+    {
+      "id": 1,
+      "userId": 1,
+      "tipo": "Dor no peito",
+      "intensidade": 3,
+      "data": "2025-10-22"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "tipo": "Tosse",
+      "intensidade": 2,
+      "data": "2025-10-21"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "tipo": "Falta de ar",
+      "intensidade": 4,
+      "data": "2025-10-22"
+    }
+  ],
+  "consultas": [
+    {
+      "id": 1,
+      "userId": 1,
+      "data": "2025-10-25",
+      "medico": "Dr. Roberto",
+      "horario": "14:00"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "data": "2025-11-10",
+      "medico": "Dra. Juliana",
+      "horario": "10:30"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "data": "2025-10-28",
+      "medico": "Dr. Fernando",
+      "horario": "09:00"
+    }
+  ],
+  "agendaItems": [
+    {
+      "id": 1,
+      "tipo": "Medicamento",
+      "hora": "09:00",
+      "descricao": "Tomar Dipirona",
+      "icone": "medication"
+    },
+    {
+      "id": 2,
+      "tipo": "Exercício",
+      "hora": "14:00",
+      "descricao": "Caminhada 15min",
+      "icone": "directions_walk"
+    },
+    {
+      "id": 3,
+      "tipo": "Hidratação",
+      "hora": "16:00",
+      "descricao": "Beber água",
+      "icone": "water_drop"
+    }
+  ],
+  "dicasSaude": [
+    {
+      "id": 1,
+      "titulo": "Hidratação",
+      "descricao": "Beba 2L água/dia",
+      "categoria": "Nutrição",
+      "icone": "water_drop"
+    },
+    {
+      "id": 2,
+      "titulo": "Respiração",
+      "descricao": "Exercícios 3x/dia",
+      "categoria": "Exercícios",
+      "icone": "air"
+    }
+  ]
+}
